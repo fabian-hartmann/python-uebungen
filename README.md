@@ -45,7 +45,7 @@ Aufbau Skript:
 Diese Übung dient dazu, csv Dateien einzulesen und dadurch Schalldruckpegel gegen Gefahrenabstufungen auszuwerten. 
 
 Aufbau Skript: 
-- Es werden csv Dateien mit with open ausgelesen und mit einem reader ausgelesen.
+- Es werden csv Dateien mit with open eingelesen.
 - Eingaben werden mit try/except überprüft 
 - Es werden Listen und Dictionaries erstellt
 - Die Ergebnisse werden kategorisch ausgewertet 
