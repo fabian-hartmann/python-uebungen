@@ -35,12 +35,20 @@ Aufbau Skript:
 - Darin wird eine for-Schleife verwendet, die auf das Dictionary zurückgreift und die Funktion für die Biegespannung beinhaltet. 
 
 ### einheiten_umrechner.py
-
 Diese Übung dient dazu, Funktionen zu definieren und Einheiten passend umrechnen zu können. 
 
 Aufbau Skript:
 - Es werden Funktionen der verschiedenen Umrechnungsfälle definiert. 
 - Anschließend werden die Umrechnungen unter Verwendung der Funktionen ausgegeben. 
+
+### schalldruckpegel_auswertung.py 
+Diese Übung dient dazu, csv Dateien einzulesen und dadurch Schalldruckpegel gegen Gefahrenabstufungen auszuwerten. 
+
+Aufbau Skript: 
+- Es werden csv Dateien mit with open ausgelesen und mit einem reader ausgelesen.
+- Eingaben werden mit try/except überprüft 
+- Es werden Listen und Dictionaries erstellt
+- Die Ergebnisse werden kategorisch ausgewertet 
 
 ## Ausführen 
 
@@ -50,6 +58,7 @@ Version: Python 3 (getestet mit 3.14)
 - `python blitzer_auswertung.py` 
 - `python abzug_auswertung.py` 
 - `python biegespannung.py` 
+- `python schalldruckpegel_auswertung.py` 
 
 ## Geplant 
 
